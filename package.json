@@ -1,0 +1,21 @@
+{
+  "name": "rgb-muunnin",
+  "version": "1.0.0",
+  "description": "RGB-to-hex-convers",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "set NODE_ENV=test&& mocha --reporter nyan",
+    "dev": "set NODE_ENV=dev&& node ./src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "supertest": "^7.2.2"
+  }
+}
