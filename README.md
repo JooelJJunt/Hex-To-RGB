@@ -11,21 +11,6 @@ A RESTful API built with Node.js and Express that converts hexadecimal color cod
     * **Unit Tests:** Tests the calculation logic in isolation using **Mocha** and **Chai**.
     * **Integration Tests:** Tests the full API lifecycle and HTTP responses using **Supertest**.
 
-## 📂 Project Structure
-
-```text
-.
-├── src/
-│   ├── server.js      # Express server and route handling
-│   ├── hexRGB.js      # Core logic for color conversion
-│   └── math.js        # Basic math utilities (optional)
-├── test/
-│   ├── server.test.js # Integration tests (API endpoints)
-│   ├── hexRGB.test.js # Unit tests (Conversion logic)
-│   └── math.test.js   # Unit tests (Math logic)
-├── package.json       # Project dependencies and scripts
-└── README.md          # Project documentation
-
 🛠️ Getting Started
 Prerequisites
 
